@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+</head>
+<body>
+
+  <h1>Admin Dashboard</h1>
+
+  <!-- ========================= -->
+  <!-- Add Doctor Section -->
+  <!-- ========================= -->
+  <h2>Add Doctor</h2>
+
+  <input type="text" id="doctorName" placeholder="Doctor Name">
+  <input type="text" id="department" placeholder="Department">
+  <input type="text" id="availableDays" placeholder="Available Days (Sun-Mon)">
+  <input type="text" id="timeSlot" placeholder="Time Slot (10AM-2PM)">
+  
+  <button onclick="addDoctor()">Add Doctor</button>
+
+  <hr>
+
+  <!-- ========================= -->
+  <!-- Doctor List Section -->
+  <!-- ========================= -->
+  <h2>Doctor List</h2>
+  <div id="adminDoctorList"></div>
+
+  <hr>
+
+  <!-- ========================= -->
+  <!-- All Appointments Section -->
+  <!-- ========================= -->
+  <h2>All Appointments</h2>
+  <div id="adminAppointments"></div>
+
+  <!-- Firebase JS -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

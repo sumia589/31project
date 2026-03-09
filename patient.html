@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patient Dashboard</title>
+</head>
+<body>
+
+  <h1>Welcome Patient</h1>
+
+  <h2>Available Doctors</h2>
+  <div id="doctorList"></div>
+
+  <h2>Book Appointment</h2>
+  <select id="selectDoctor">
+    <option value="">Select Doctor</option>
+  </select>
+  <input type="date" id="appointmentDate">
+  <button onclick="bookAppointment()">Book Appointment</button>
+
+  <!-- 🔽 নতুন অংশ এখানে যোগ করা হয়েছে -->
+  <h2>My Appointments</h2>
+  <div id="myAppointments"></div>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
